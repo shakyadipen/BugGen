@@ -1,0 +1,6 @@
+config.json
+node_modules/
+.DS_Store
+*.log
+BGR-1.png
+BGR-2.png
